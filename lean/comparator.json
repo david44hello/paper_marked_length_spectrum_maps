@@ -1,0 +1,21 @@
+{
+  "challenge_module": "RegistryChallenge",
+  "solution_module": "MarkedLengthMaps",
+  "theorem_names": [
+    "MarkedLengthMaps.theorem_I_nonshortening_isometry",
+    "MarkedLengthMaps.theorem_II_part1_mean_chord",
+    "MarkedLengthMaps.theorem_II_part2_mean_speed",
+    "MarkedLengthMaps.theorem_III_short_minimizer",
+    "MarkedLengthMaps.theorem_IV_regular_loops",
+    "MarkedLengthMaps.theorem_V_part1_exit_probability",
+    "MarkedLengthMaps.theorem_V_part2_level_crossings",
+    "MarkedLengthMaps.theorem_VI_part1_graph_lift",
+    "MarkedLengthMaps.theorem_VI_part2_confined_exit"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

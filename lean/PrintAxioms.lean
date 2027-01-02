@@ -1,0 +1,23 @@
+-- Copyright (C) Dave Goel 2026--now. See LICENSE.
+module
+
+import MarkedLengthMaps
+
+#check @MarkedLengthMaps.theorem_I_nonshortening_isometry
+#print axioms MarkedLengthMaps.theorem_I_nonshortening_isometry
+#check @MarkedLengthMaps.theorem_II_part1_mean_chord
+#print axioms MarkedLengthMaps.theorem_II_part1_mean_chord
+#check @MarkedLengthMaps.theorem_II_part2_mean_speed
+#print axioms MarkedLengthMaps.theorem_II_part2_mean_speed
+#check @MarkedLengthMaps.theorem_III_short_minimizer
+#print axioms MarkedLengthMaps.theorem_III_short_minimizer
+#check @MarkedLengthMaps.theorem_IV_regular_loops
+#print axioms MarkedLengthMaps.theorem_IV_regular_loops
+#check @MarkedLengthMaps.theorem_V_part1_exit_probability
+#print axioms MarkedLengthMaps.theorem_V_part1_exit_probability
+#check @MarkedLengthMaps.theorem_V_part2_level_crossings
+#print axioms MarkedLengthMaps.theorem_V_part2_level_crossings
+#check @MarkedLengthMaps.theorem_VI_part1_graph_lift
+#print axioms MarkedLengthMaps.theorem_VI_part1_graph_lift
+#check @MarkedLengthMaps.theorem_VI_part2_confined_exit
+#print axioms MarkedLengthMaps.theorem_VI_part2_confined_exit
